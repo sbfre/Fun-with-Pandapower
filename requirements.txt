@@ -1,0 +1,6 @@
+pandapower
+numpy
+pandas
+matplotlib
+jupyterlab
+numba
